@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ROI Digital Pte Ltd — Digital Media Partner</title>
+<meta name="description" content="ROI Digital Pte Ltd is a Singapore-based digital media partner helping businesses grow their digital presence through media production, social media strategy, and creative content." />
+<meta property="og:title" content="ROI Digital Pte Ltd" />
+<meta property="og:description" content="Your Digital Media Partner. Singapore-based. Open to all industries." />
+<meta property="og:url" content="https://www.roidigital.sg" />
+<link rel="icon" type="image/svg+xml" href="assets/ROI_logo_light.png" />
+<link rel="apple-touch-icon" href="assets/ROI_logo_light.png" />
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --navy: #0D2C4E; --roi-blue: #2464B9; --roi-green: #54C422;
+  --green-deep: #1F8A5B; --amber: #D4920A; --amber-light: #FBF0D6;
+  --paper: #F4ECD6; --paper-warm: #FBF6E7; --ink: #1A1A2E;
+  --ink-soft: #3B3528; --ink-mute: #7A6A52; --white: #FFFFFF;
+  --border: rgba(26,26,46,0.12); --border-amber: rgba(212,146,10,0.25);
+}
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background: var(--paper); color: var(--ink); line-height: 1.6; }
+nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(244,236,214,0.94); backdrop-filter: blur(12px); border-bottom: 0.5px solid var(--border-amber); padding: 0 2rem; display: flex; align-items: center; height: 64px; }
+.nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.nav-logo-mark { width: 34px; height: 34px; border-radius: 7px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.nav-logo-mark img { width: 34px; height: 34px; object-fit: contain; }
+.nav-brand-name { font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 700; color: var(--navy); letter-spacing: -0.01em; }
+.nav-links { margin-left: auto; display: flex; gap: 1.75rem; align-items: center; }
+.nav-links a { font-size: 13px; font-weight: 400; color: var(--ink-mute); text-decoration: none; transition: color 0.15s; }
+.nav-links a:hover { color: var(--navy); }
+.nav-cta { font-size: 13px !important; font-weight: 600 !important; background: var(--navy); color: var(--roi-green) !important; padding: 8px 18px; border-radius: 6px; transition: background 0.15s !important; }
+.nav-cta:hover { background: var(--roi-blue) !important; color: var(--white) !important; }
+.hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 120px 2rem 80px; position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 70% 50% at 50% 55%, rgba(36,100,185,0.07) 0%, transparent 70%); pointer-events: none; }
+.hero-eyebrow { font-size: 10px; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--amber); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 14px; }
+.hero-eyebrow::before, .hero-eyebrow::after { content: ''; display: block; width: 28px; height: 1px; background: var(--amber); opacity: 0.5; }
+.hero h1 { font-family: 'Source Serif 4', serif; font-size: clamp(38px, 6.5vw, 76px); font-weight: 700; line-height: 1.1; color: var(--navy); margin-bottom: 1.25rem; max-width: 860px; letter-spacing: -0.02em; }
+.hero h1 em { font-style: italic; color: var(--roi-blue); }
+.hero-sub { font-size: 17px; font-weight: 400; line-height: 1.8; color: var(--ink-soft); max-width: 520px; margin-bottom: 0.75rem; }
+.hero-tagline { font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 2.5rem; }
+.hero-tagline .accent { color: var(--amber); }
+.hero-name-origin { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; color: var(--ink-mute); border: 0.5px solid var(--border-amber); border-radius: 40px; padding: 7px 16px; background: rgba(212,146,10,0.06); margin-bottom: 2.5rem; }
+.hero-name-origin strong { color: var(--amber); font-weight: 600; }
+.sep { opacity: 0.4; }
+.hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn-primary { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600; background: var(--navy); color: var(--roi-green); border: none; border-radius: 6px; padding: 13px 28px; cursor: pointer; text-decoration: none; transition: background 0.15s; }
+.btn-primary:hover { background: var(--roi-blue); color: var(--white); }
+.btn-secondary { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 400; background: transparent; color: var(--navy); border: 1px solid var(--border); border-radius: 6px; padding: 13px 28px; cursor: pointer; text-decoration: none; transition: background 0.15s; }
+.btn-secondary:hover { background: var(--paper-warm); }
+section { padding: 90px 2rem; }
+.container { max-width: 1060px; margin: 0 auto; }
+.section-eyebrow { font-size: 10px; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--amber); display: flex; align-items: center; gap: 10px; margin-bottom: 1.25rem; }
+.section-eyebrow::after { content: ''; display: block; width: 40px; height: 1px; background: var(--amber); opacity: 0.4; }
+.section-title { font-family: 'Source Serif 4', serif; font-size: clamp(28px, 3.5vw, 44px); font-weight: 700; line-height: 1.15; color: var(--navy); margin-bottom: 1.25rem; letter-spacing: -0.015em; }
+.section-title em { font-style: italic; color: var(--roi-blue); }
+.section-body { font-size: 16px; font-weight: 400; line-height: 1.85; color: var(--ink-soft); max-width: 620px; }
+.about-bg { background: var(--paper-warm); }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; margin-top: 3.5rem; }
+.about-body p { font-size: 15px; font-weight: 400; line-height: 1.9; color: var(--ink-soft); margin-bottom: 1.25rem; }
+.about-body p:last-child { margin-bottom: 0; }
+.about-body em { font-style: italic; color: var(--navy); }
+.values { display: flex; flex-direction: column; gap: 0; }
+.value-item { display: flex; gap: 14px; padding: 16px 0; border-bottom: 0.5px solid var(--border); }
+.value-item:first-child { padding-top: 0; }
+.value-item:last-child { border-bottom: none; }
+.value-num { font-family: 'Source Serif 4', serif; font-size: 12px; font-weight: 600; color: var(--amber); min-width: 18px; margin-top: 2px; }
+.value-text strong { display: block; font-size: 13px; font-weight: 600; color: var(--navy); margin-bottom: 3px; }
+.value-text span { font-size: 13px; color: var(--ink-mute); line-height: 1.6; }
+.services-bg { background: var(--navy); }
+.services-bg .section-eyebrow { color: var(--amber); }
+.services-bg .section-eyebrow::after { background: var(--amber); }
+.services-bg .section-title { color: var(--paper); }
+.services-bg .section-title em { color: var(--roi-green); }
+.services-bg .section-body { color: rgba(244,236,214,0.6); }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1px; margin-top: 3rem; border: 1px solid rgba(212,146,10,0.2); border-radius: 12px; overflow: hidden; }
+.service-item { background: rgba(255,255,255,0.03); padding: 1.75rem 1.5rem; transition: background 0.15s; }
+.service-item:hover { background: rgba(212,146,10,0.07); }
+.service-icon { font-size: 20px; margin-bottom: 0.75rem; display: block; }
+.service-name { font-size: 14px; font-weight: 600; color: var(--paper); margin-bottom: 6px; letter-spacing: -0.01em; }
+.service-desc { font-size: 12px; color: rgba(244,236,214,0.45); line-height: 1.7; }
+.pricing-note { margin-top: 2rem; padding: 1.25rem 1.75rem; border: 0.5px solid rgba(212,146,10,0.2); border-radius: 10px; background: rgba(212,146,10,0.04); }
+.pricing-note p { font-size: 13px; color: rgba(244,236,214,0.55); line-height: 1.8; }
+.pricing-note strong { color: var(--amber); font-weight: 600; }
+.units-bg { background: var(--paper); }
+.unit-card { background: var(--white); border: 0.5px solid var(--border); border-radius: 14px; padding: 2.25rem; margin-bottom: 1.5rem; position: relative; overflow: hidden; }
+.unit-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; }
+.unit-card.green::before { background: var(--green-deep); }
+.unit-card.blue::before { background: var(--roi-blue); }
+.unit-header { display: flex; align-items: flex-start; gap: 1.25rem; margin-bottom: 1.5rem; }
+.unit-badge { width: 46px; height: 46px; border-radius: 10px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+.unit-kicker { font-size: 10px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 4px; }
+.unit-name { font-family: 'Source Serif 4', serif; font-size: 24px; font-weight: 700; color: var(--navy); line-height: 1.2; letter-spacing: -0.01em; }
+.unit-tagline { font-size: 13px; font-style: italic; color: var(--ink-mute); margin-top: 3px; }
+.unit-desc { font-size: 14px; font-weight: 400; line-height: 1.85; color: var(--ink-soft); margin-bottom: 1.25rem; }
+.unit-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 1.5rem; }
+.chip { font-size: 11px; font-weight: 500; border: 0.5px solid var(--border); border-radius: 20px; padding: 3px 11px; color: var(--ink-mute); background: var(--paper); }
+.unit-link { font-size: 13px; font-weight: 600; color: var(--roi-blue); text-decoration: none; }
+.unit-link:hover { text-decoration: underline; }
+.plans-bg { background: var(--paper-warm); }
+.plan-group-label { font-size: 10px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--amber); margin: 2rem 0 1rem; }
+.pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; }
+.price-card { background: var(--white); border: 0.5px solid var(--border); border-radius: 10px; padding: 1.25rem; }
+.price-card.featured { border-color: var(--roi-blue); border-width: 1.5px; }
+.price-tier { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-mute); margin-bottom: 6px; }
+.price-amount { font-family: 'Source Serif 4', serif; font-size: 30px; font-weight: 700; color: var(--navy); line-height: 1; margin-bottom: 3px; }
+.price-period { font-size: 11px; color: var(--ink-mute); margin-bottom: 10px; }
+.price-desc { font-size: 12px; font-style: italic; color: var(--ink-mute); margin-bottom: 8px; }
+.price-features { font-size: 12px; color: var(--ink-soft); line-height: 1.7; }
+.legal-box { background: var(--white); border: 0.5px solid var(--border-amber); border-radius: 12px; padding: 1.75rem 2rem; margin-top: 2rem; }
+.legal-box p { font-size: 13px; line-height: 1.8; color: var(--ink-mute); }
+.legal-box p + p { margin-top: 0.75rem; }
+.legal-box strong { color: var(--ink-soft); font-weight: 600; }
+.contact-bg { background: var(--navy); }
+.contact-bg .section-eyebrow { color: var(--amber); }
+.contact-bg .section-eyebrow::after { background: var(--amber); }
+.contact-bg .section-title { color: var(--paper); }
+.contact-bg .section-title em { color: var(--roi-green); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-top: 3rem; }
+.contact-info p { font-size: 15px; font-weight: 300; line-height: 1.9; color: rgba(244,236,214,0.6); margin-bottom: 1.75rem; }
+.contact-detail { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 1rem; }
+.contact-detail-label { font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber); min-width: 80px; margin-top: 2px; flex-shrink: 0; }
+.contact-detail-val { font-size: 13px; color: rgba(244,236,214,0.65); line-height: 1.6; }
+.open-note { margin-top: 1.5rem; padding: 1rem 1.25rem; border: 0.5px solid rgba(84,196,34,0.2); border-radius: 8px; background: rgba(84,196,34,0.04); }
+.open-note p { font-size: 13px; color: rgba(244,236,214,0.55); line-height: 1.7; }
+.open-note strong { color: var(--roi-green); font-weight: 600; }
+.contact-form { display: flex; flex-direction: column; gap: 13px; }
+.form-group { display: flex; flex-direction: column; gap: 5px; }
+.form-label { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(244,236,214,0.4); }
+.form-input { font-family: 'Inter', sans-serif; font-size: 14px; background: rgba(255,255,255,0.05); border: 0.5px solid rgba(255,255,255,0.12); border-radius: 6px; padding: 11px 14px; color: var(--paper); outline: none; transition: border-color 0.15s; }
+.form-input:focus { border-color: rgba(212,146,10,0.5); }
+.form-input::placeholder { color: rgba(244,236,214,0.2); }
+textarea.form-input { resize: vertical; min-height: 100px; }
+select.form-input option { background: var(--navy); }
+footer { background: #0A1929; padding: 2.5rem 2rem; border-top: 0.5px solid rgba(212,146,10,0.12); }
+.footer-inner { max-width: 1060px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; }
+.footer-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+.footer-brand { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 700; color: rgba(244,236,214,0.35); letter-spacing: -0.01em; }
+.footer-tagline { font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(212,146,10,0.5); }
+.footer-legal { font-size: 11px; color: rgba(244,236,214,0.22); line-height: 1.8; border-top: 0.5px solid rgba(255,255,255,0.05); padding-top: 1rem; }
+@media (max-width: 680px) { .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; } .nav-links { display: none; } }
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-brand" href="#">
+    <div class="nav-logo-mark"><img src="assets/ROI_logo_light.png" alt="ROI Digital" /></div>
+    <span class="nav-brand-name">ROI Digital</span>
+  </a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#ministries">Ministries</a>
+    <a href="#ourfaithjournal">OfJ</a>
+    <a href="#contact" class="nav-cta">Work with us</a>
+  </div>
+</nav>
+<section class="hero">
+  <div class="hero-eyebrow">Digital Media Partner · Singapore</div>
+  <div style="margin-bottom:1.5rem;">
+    <img src="assets/ROI_logo_light.png" alt="ROI Digital Pte Ltd" style="height:64px; width:auto; display:block; margin:0 auto;" />
+  </div>
+  <h1>Every mission deserves<br>to be <em>truly seen.</em></h1>
+  <p class="hero-sub">ROI Digital partners with businesses and organisations across all industries to grow their digital presence — through media production, social media strategy, and creative content.</p>
+  <div class="hero-tagline">Returns <span class="accent">·</span> In <span class="accent">·</span> His <span class="accent">·</span> Way</div>
+  <div class="hero-name-origin">
+    <strong>ROI</strong><span class="sep">·</span>Return on investment<span class="sep">·</span>From <em>El Roi</em> — the one who sees
+  </div>
+  <div class="hero-actions">
+    <a href="#contact" class="btn-primary">Request a proposal</a>
+    <a href="#services" class="btn-secondary">See our services</a>
+  </div>
+</section>
+<section id="about" class="about-bg">
+  <div class="container">
+    <div class="section-eyebrow">About ROI Digital</div>
+    <h2 class="section-title">Good work, done with<br><em>integrity</em>, speaks for itself.</h2>
+    <div class="about-grid">
+      <div class="about-body">
+        <p>ROI Digital Pte Ltd is a Singapore-based digital media partner built on a simple conviction: every business, every brand, and every story deserves to be truly seen. We help companies navigate the digital world — with strategy, creativity, and a standard of work we are proud to put our name on.</p>
+        <p>The name ROI carries a dual meaning. To the business world, it means return on investment — real, measurable results. To us, it runs deeper. ROI is drawn from <em>El Roi</em>, the Hebrew name meaning "the one who sees" — a reminder that we show up for every client as though the work truly matters. Because to us, it always does.</p>
+        <p>We serve businesses and organisations across all industries — from startups finding their voice to established companies navigating a digital shift. We welcome every enquiry. No project is too small to be seen.</p>
+      </div>
+      <div class="values">
+        <div class="value-item"><div class="value-num">01</div><div class="value-text"><strong>Integrity in every brief</strong><span>We do what we say and say what we mean — to every client, every time.</span></div></div>
+        <div class="value-item"><div class="value-num">02</div><div class="value-text"><strong>Diligence as a standard</strong><span>Every client gets our best — not just our available.</span></div></div>
+        <div class="value-item"><div class="value-num">03</div><div class="value-text"><strong>Results with meaning</strong><span>ROI is not just a metric — it is a measure of trust built over time.</span></div></div>
+        <div class="value-item"><div class="value-num">04</div><div class="value-text"><strong>Serve well, leave well</strong><span>We aim to leave every client better than we found them.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="services" class="services-bg">
+  <div class="container">
+    <div class="section-eyebrow">What we do</div>
+    <h2 class="section-title" style="color:var(--paper);">Services &amp; <em>Pricing</em></h2>
+    <p class="section-body">We work with businesses across all industries — faith-based or secular, local or international. Contact us to discuss your project and receive a tailored proposal.</p>
+    <div class="services-grid">
+      <div class="service-item"><span class="service-icon">📱</span><div class="service-name">Social Media Strategy</div><div class="service-desc">Platform planning, content calendars, audience growth, and campaign management.</div></div>
+      <div class="service-item"><span class="service-icon">🎬</span><div class="service-name">Media Production</div><div class="service-desc">Video content, animated productions, YouTube, reels, shorts, and digital-first formats.</div></div>
+      <div class="service-item"><span class="service-icon">✍️</span><div class="service-name">Creative Content</div><div class="service-desc">Copywriting, brand storytelling, email marketing, and content that communicates with clarity.</div></div>
+      <div class="service-item"><span class="service-icon">📣</span><div class="service-name">Ad Campaigns</div><div class="service-desc">Paid social advertising, ad creative production, audience targeting, and performance reporting.</div></div>
+      <div class="service-item"><span class="service-icon">🌐</span><div class="service-name">Digital Adoption</div><div class="service-desc">Helping businesses transition into digital — channels, tools, workflows, and sustainable presence.</div></div>
+      <div class="service-item"><span class="service-icon">🤝</span><div class="service-name">Custom Projects</div><div class="service-desc">Open to collaboration on any digital or media challenge. Enquire and we will respond within 2 business days.</div></div>
+    </div>
+    <div class="pricing-note"><p><strong>Pricing:</strong> All services are quoted per project or on a monthly retainer basis depending on scope. Contact us for a proposal tailored to your needs. We welcome enquiries from all industries — no project is too early-stage to discuss.</p></div>
+  </div>
+</section>
+<section id="ministries" class="units-bg">
+  <div class="container">
+    <div class="section-eyebrow">Ministry Initiatives</div>
+    <h2 class="section-title">Built alongside<br>our <em>marketplace</em> work.</h2>
+    <p class="section-body">ROI Digital operates two faith-based ministry initiatives — each building digital content and tools that serve families and communities globally. These are separate from our commercial services and open to partnership enquiries.</p>
+    <div style="margin-top:3rem;">
+      <div class="unit-card green">
+        <div class="unit-header">
+          <div class="unit-badge" style="background:transparent; padding:0; width:46px; height:46px; flex-shrink:0;">
+            <img src="assets/DKY_logo_color_512.png" alt="DKYM Ministry" style="width:46px; height:46px; object-fit:contain; border-radius:10px;" />
+          </div>
+          <div>
+            <div class="unit-kicker">Stories that follow Him · DKYM Ministry</div>
+            <div class="unit-name">Faithful The Donkey</div>
+            <div class="unit-tagline">Faithful in following. Brave in the telling.</div>
+          </div>
+        </div>
+        <p class="unit-desc">DKYM Ministry is a faith-based digital content ministry that produces animated Bible story videos for families across all generations. Its flagship series — <em>Faithful The Donkey: I Was There!</em> — follows Faithful, a young donkey, alongside companions Samuel and Esther, as they witness and retell the story of the resurrection in warm, accessible storytelling built for every generation in the room.</p>
+        <p class="unit-desc">Every episode asks one question: <em>"The world sees it this way. God sees it this way. Which is wiser?"</em> Content is designed for global distribution with multilingual subtitles, and includes active outreach to vulnerable children in underserved communities.</p>
+        <div class="unit-chips">
+          <span class="chip">Animated video series</span><span class="chip">YouTube</span><span class="chip">Family &amp; all generations</span><span class="chip">Multilingual</span><span class="chip">Sunday school</span><span class="chip">Global outreach</span>
+        </div>
+        <div style="margin-bottom:1.25rem;">
+          <img src="assets/DKY_lockup_horizontal.png" alt="DKYM Ministry" style="height:48px; width:auto; max-width:100%; object-fit:contain;" />
+        </div>
+        <a class="unit-link" href="https://www.youtube.com/@FaithfulTheDonkey" target="_blank">Watch on YouTube → @FaithfulTheDonkey</a>
+      </div>
+      <div class="unit-card blue" id="ourfaithjournal">
+        <div class="unit-header">
+          <div class="unit-badge" style="background:transparent; padding:0; width:46px; height:46px; flex-shrink:0;">
+            <img src="assets/OFJ_logo.png" alt="OurFaithJournal" style="width:46px; height:46px; object-fit:contain; border-radius:10px;" />
+          </div>
+          <div>
+            <div class="unit-kicker">OfJ Ministry · Faith Tools · ROI Digital Pte Ltd</div>
+            <div class="unit-name">OurFaithJournal</div>
+            <div class="unit-tagline">Record every miracle. Never forget God's goodness.</div>
+          </div>
+        </div>
+        <p class="unit-desc"><strong>OfJ Ministry</strong> exists to build digital faith tools that equip believers to become effective disciples of Jesus Christ. Its flagship tool, <strong>OurFaithJournal</strong>, is a private subscription journalling platform where individuals, families, and communities record testimonies, prayers, and faith notes — preserving their faith story as a personal and family legacy.</p>
+        <p class="unit-desc">OurFaithJournal serves users in five languages — English, Simplified Chinese, Thai, Vietnamese, and Japanese — with Bahasa Indonesia, Burmese, and Tamil planned. It includes a Family Altar for private group sharing, a Prayer Room, AI-assisted Bible verse matching, and Thomas — a multilingual AI companion available around the clock. Works on any device, any browser, no app store required.</p>
+        <div class="unit-chips">
+          <span class="chip">Subscription SaaS</span><span class="chip">5 languages</span><span class="chip">AI verse matching</span><span class="chip">Family Altar</span><span class="chip">Prayer Room</span><span class="chip">PWA · any device</span><span class="chip">Free to start</span>
+        </div>
+        <a class="unit-link" href="https://www.ourfaithjournal.com" target="_blank">Visit OurFaithJournal →</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="plans-bg" style="padding-top:0; padding-bottom:90px;">
+  <div class="container">
+    <div class="section-eyebrow">OurFaithJournal — Subscription plans</div>
+    <h2 class="section-title">Your plan.<br><em>Your pace.</em></h2>
+    <p class="section-body">Start free. Upgrade when you are ready. Admin pays for the group altar — members always stay as Chosen, free.</p>
+    <div class="plan-group-label">Build my Altar — Personal plans</div>
+    <div class="pricing-grid">
+      <div class="price-card"><div class="price-tier">Chosen</div><div class="price-amount">$0</div><div class="price-period">Free · Personal</div><div class="price-desc">For every registered believer.</div><div class="price-features">12 testimonies · 3 AI verse matches · Faith Notes · Prayer Room</div></div>
+      <div class="price-card featured"><div class="price-tier" style="color:var(--roi-blue);">Always Blessed</div><div class="price-amount">$10</div><div class="price-period">per year · Personal</div><div class="price-desc">For the believer who never wants to stop writing.</div><div class="price-features">Unlimited testimonies · 7 AI verse matches · OfJ Reflection · Everything in Chosen</div></div>
+    </div>
+    <div class="plan-group-label">Build our Family Altar — Shared plans</div>
+    <p style="font-size:13px; color:var(--ink-mute); margin-bottom:1rem; font-style:italic;">Admin pays for the Altar. Members stay as Chosen — free.</p>
+    <div class="pricing-grid">
+      <div class="price-card"><div class="price-tier">Beloved</div><div class="price-amount">$0</div><div class="price-period">Free · 2 members</div><div class="price-desc">For couples &amp; prayer partners.</div><div class="price-features">Shared Altar · Shared Calendar · FA PDF export</div></div>
+      <div class="price-card"><div class="price-tier">Family</div><div class="price-amount">$10</div><div class="price-period">per year · Up to 10</div><div class="price-desc">For households &amp; cell groups.</div><div class="price-features">All Beloved features · Group Notices · Group Calendar</div></div>
+      <div class="price-card"><div class="price-tier">Tribe</div><div class="price-amount">$24</div><div class="price-period">per year · Up to 30</div><div class="price-desc">For extended families &amp; life groups.</div><div class="price-features">All Family features · Duty Rostering</div></div>
+      <div class="price-card"><div class="price-tier">Community</div><div class="price-amount">$60</div><div class="price-period">per year · Up to 100</div><div class="price-desc">For larger communities.</div><div class="price-features">All Tribe features · Monthly Newsletter</div></div>
+      <div class="price-card featured"><div class="price-tier" style="color:var(--roi-blue);">Church</div><div class="price-amount">$153</div><div class="price-period">per year · Up to 300</div><div class="price-desc">For congregations.</div><div class="price-features">All Community features · Full platform access</div></div>
+    </div>
+    <div class="legal-box">
+      <p><strong>Subscription disclaimer:</strong> OurFaithJournal is a private digital platform operated by ROI Digital Pte Ltd, Singapore. Subscription fees are commercial payments for access to platform features. This is not a charitable fundraising appeal under Singapore's Charities Act. Subscriptions are not donations to a registered charity and are not tax-deductible. No tax-deductible receipts are issued.</p>
+      <p>Fees go directly toward hosting, development, and maintaining the platform for all users. All AI features are powered by Google Gemini. PDPA 2012 compliant.</p>
+    </div>
+  </div>
+</section>
+<section id="contact" class="contact-bg">
+  <div class="container">
+    <div class="section-eyebrow">Get in touch</div>
+    <h2 class="section-title" style="color:var(--paper);">Let's work<br><em>together.</em></h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>Whether you need a digital media partner for your business, want to collaborate on a project, or have a question about any of our ministry initiatives — we would love to hear from you. We welcome enquiries from all industries.</p>
+        <div class="contact-detail"><div class="contact-detail-label">Company</div><div class="contact-detail-val">ROI Digital Pte Ltd</div></div>
+        <div class="contact-detail"><div class="contact-detail-label">Location</div><div class="contact-detail-val">Singapore · Serving clients locally and globally</div></div>
+        <div class="contact-detail"><div class="contact-detail-label">Email</div><div class="contact-detail-val">roidigitalsg@gmail.com</div></div>
+        <div class="contact-detail"><div class="contact-detail-label">Response</div><div class="contact-detail-val">Within 2 business days</div></div>
+        <div class="open-note"><p><strong>Open to all industries.</strong> ROI Digital serves businesses of all types — faith-based or secular, startup or established. Every enquiry is welcome.</p></div>
+      </div>
+      <div>
+        <form class="contact-form" action="mailto:roidigitalsg@gmail.com" method="POST" enctype="text/plain">
+          <div class="form-group"><label class="form-label">Your name</label><input type="text" class="form-input" placeholder="Full name" required /></div>
+          <div class="form-group"><label class="form-label">Email address</label><input type="email" class="form-input" placeholder="you@company.com" required /></div>
+          <div class="form-group"><label class="form-label">Company / Organisation</label><input type="text" class="form-input" placeholder="Optional" /></div>
+          <div class="form-group"><label class="form-label">I am enquiring about</label>
+            <select class="form-input">
+              <option value="">Select a topic</option>
+              <option>Social Media Strategy</option>
+              <option>Media Production</option>
+              <option>Creative Content</option>
+              <option>Ad Campaigns</option>
+              <option>Digital Adoption</option>
+              <option>Custom project or collaboration</option>
+              <option>DKYM Ministry / Faithful The Donkey</option>
+              <option>OurFaithJournal (OfJ)</option>
+              <option>General enquiry</option>
+            </select>
+          </div>
+          <div class="form-group"><label class="form-label">Tell us about your project</label><textarea class="form-input" placeholder="Describe what you need — we will respond within 2 business days."></textarea></div>
+          <button type="submit" class="btn-primary" style="width:100%; margin-top:4px; font-size:14px;">Send enquiry</button>
+        </form>
+        <div id="form-thanks" style="display:none; margin-top:1.5rem; padding:1.25rem; border:0.5px solid rgba(84,196,34,0.3); border-radius:8px; background:rgba(84,196,34,0.06);">
+          <p style="font-size:14px; color:rgba(244,236,214,0.8); line-height:1.7;">Thank you — your enquiry has been received. We will be in touch within 2 business days.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div style="display:flex; align-items:center; gap:12px;">
+        <img src="assets/ROI_logo_dark.png" alt="ROI Digital Pte Ltd" style="height:32px; width:auto; object-fit:contain; opacity:0.6;" />
+        <div class="footer-brand">ROI Digital Pte Ltd · Singapore</div>
+      </div>
+      <div class="footer-tagline">Returns <span style="color:var(--amber);">·</span> In <span style="color:var(--amber);">·</span> His <span style="color:var(--amber);">·</span> Way</div>
+    </div>
+    <div class="footer-legal">© 2026 ROI Digital Pte Ltd, Singapore. ROI Digital is the parent company; OfJ Ministry (OurFaithJournal) and DKYM Ministry are its ministry initiatives. OurFaithJournal is not a registered charity. Subscription fees are not charitable donations and are not tax-deductible. All AI features are powered by Google Gemini. PDPA 2012 compliant.</div>
+  </div>
+</footer>
+<script>
+function handleSubmit(e) {
+  document.querySelector('.contact-form').style.display = 'none';
+  document.getElementById('form-thanks').style.display = 'block';
+}
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+});
+</script>
+</body>
+</html>
